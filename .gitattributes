@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+node_modules/** -text
+dist/** -text
+build/** -text
+.DS_Store -text
